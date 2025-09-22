@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  golang:
+    build: ./golang
+    ports:
+      - "8080:8080"
+  nodejs:
+    build: ./nodejs
+    ports:
+      - "3000:3000"
+  php:
+    build: ./php
+    ports:
+      - "8000:8000"
+  python:
+    build: ./python
+    ports:
+      - "5000:5000"
